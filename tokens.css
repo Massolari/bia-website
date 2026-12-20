@@ -1,0 +1,106 @@
+/*
+ * Design system "Rosé clássico" — tokens
+ * Documentação: DESIGN-SYSTEM.md
+ */
+:root {
+  /* Cores base */
+  --color-blush-50: #FFF7F9;
+  --color-blush-100: #FBEFF1;
+  --color-blush-200: #F6CFD8;
+  --color-blush-300: #F3B7C4;
+  --color-rose-400: #C75B7A;
+  --color-rose-600: #A8305A;
+  --color-rose-800: #7D2143;
+  --color-plum-900: #3B2129;
+  --color-plum-700: #6E4F58;
+  --color-white: #FFFFFF;
+
+  /* Cores por função */
+  --color-bg: var(--color-blush-100);
+  --color-surface: var(--color-white);
+  --color-surface-soft: rgba(255, 255, 255, 0.6);
+  --color-text: var(--color-plum-900);
+  --color-text-muted: var(--color-plum-700);
+  --color-text-on-brand: var(--color-white);
+  --color-brand: var(--color-rose-600);
+  --color-brand-hover: var(--color-rose-800);
+  --color-accent: var(--color-rose-400);
+  --color-chip-bg: var(--color-blush-200);
+  --color-chip-text: var(--color-rose-800);
+  --color-photo-ring: var(--color-blush-300);
+  --color-rule: #ECC9D1;
+  --color-focus: var(--color-rose-600);
+
+  /* Fundos das seções (sobre a imagem de fundo) */
+  --section-white: rgba(255, 255, 255, 0.95);
+  --section-rose: linear-gradient(135deg, rgba(246, 207, 216, 0.8) 0%, rgba(246, 207, 216, 0.97) 100%);
+  --section-blush: linear-gradient(135deg, rgba(251, 239, 241, 0.85) 0%, rgba(246, 207, 216, 0.9) 100%);
+  --section-powder: linear-gradient(135deg, rgba(255, 247, 249, 0.85) 0%, rgba(251, 239, 241, 0.92) 100%);
+  --section-deep: rgba(168, 48, 90, 0.96);
+
+  /* Tipografia */
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Montserrat', system-ui, sans-serif;
+  --weight-light: 300;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  --text-xs: 0.85rem;
+  --text-sm: 0.95rem;
+  --text-base: 1rem;
+  --text-md: 1.05rem;
+  --text-lg: 1.1rem;
+  --title-sm: 1.5rem;
+  --title-md: 2rem;
+  --title-lg: 2.5rem;
+  --price-lg: 2.5rem;
+
+  --leading-tight: 1.1;
+  --leading-base: 1.6;
+  --leading-relaxed: 1.8;
+
+  /* Espaçamento */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 25px;
+  --space-7: 35px;
+  --space-8: 50px;
+  --space-9: 70px;
+  --space-10: 80px;
+
+  /* Larguras de conteúdo */
+  --width-text: 600px;
+  --width-wide: 700px;
+
+  /* Raios */
+  --radius-sm: 10px;
+  --radius-md: 18px;
+  --radius-pill: 999px;
+  --radius-round: 50%;
+
+  /* Sombras */
+  --shadow-sm: 0 4px 12px rgba(59, 33, 41, 0.10);
+  --shadow-md: 0 8px 25px rgba(59, 33, 41, 0.15);
+  --shadow-brand: 0 6px 18px rgba(168, 48, 90, 0.30);
+
+  /* Movimento */
+  --ease: ease;
+  --duration-fast: 0.2s;
+  --duration-base: 0.3s;
+  --duration-reveal: 0.8s;
+}
+
+@media (max-width: 480px) {
+  :root {
+    --title-md: 1.6rem;
+    --title-lg: 2rem;
+    --price-lg: 2rem;
+    --text-lg: 1rem;
+    --text-md: 1rem;
+  }
+}
