@@ -273,6 +273,74 @@ h3 {
   font-family: 'Montserrat', sans-serif;
 }
 
+.service-subtitle {
+  font-size: 1rem;
+  color: #777;
+  font-style: italic;
+  font-weight: 400;
+  margin: 4px 0 15px;
+}
+
+.service-location {
+  display: inline-block;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #B8345E;
+  background: rgba(255, 255, 255, 0.6);
+  border-radius: 999px;
+  padding: 6px 18px;
+  margin-bottom: 25px;
+}
+
+.service-benefits {
+  list-style: none;
+  display: inline-block;
+  text-align: left;
+  margin: -15px auto 25px;
+  font-size: 1rem;
+  color: #555;
+  font-weight: 300;
+  line-height: 1.6;
+}
+
+.service-benefits li {
+  position: relative;
+  padding-left: 28px;
+  margin-bottom: 10px;
+}
+
+.service-benefits li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: #B8345E;
+  font-weight: 700;
+}
+
+.service-fine-print {
+  font-size: 0.85rem;
+  color: #777;
+  font-style: italic;
+  margin-bottom: 35px;
+}
+
+.service-note {
+  background: rgba(255, 255, 255, 0.6);
+  border-left: 4px solid #C75B7A;
+  border-radius: 10px;
+  padding: 18px 22px;
+  margin-bottom: 35px;
+  text-align: left;
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.7;
+}
+
+.service-note strong {
+  color: #B8345E;
+  font-weight: 600;
+}
+
 .service-description {
   font-size: 1.05rem;
   color: #555;
