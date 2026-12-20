@@ -5,17 +5,28 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Beatriz Massolari - Maquiadora Profissional</title>
+  <meta name="description"
+    content="Maquiagem e penteado para noivas, convidadas e eventos em Toulouse. Pacote Noiva com teste antes do grande dia e atendimento no local que você escolher. Agende pelo WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Beatriz Massolari Makeup">
+  <meta property="og:title" content="Beatriz Massolari - Maquiagem e penteado em Toulouse">
+  <meta property="og:description"
+    content="Maquiagem e penteado para noivas, convidadas e eventos. Mais de 10 anos de experiência. Agende pelo WhatsApp.">
+  <!-- og:image precisa de URL absoluta: preencher quando o domínio do site estiver definido, ex.:
+  <meta property="og:image" content="https://SEU-DOMINIO/perfil.jpg"> -->
+  <meta name="theme-color" content="#A8305A">
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Montserrat:wght@300;400;500;600&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="tokens.css">
   <link rel="stylesheet" href="styles.css">
   <script defer>
     document.addEventListener('DOMContentLoaded', () => {
-      const sections = document.querySelectorAll('.about-section, .services-title, .service-section, .text-with-photo');
+      const sections = document.querySelectorAll('.about-section, .service-section, .text-with-photo');
 
       const observerOptions = {
         threshold: 0.15,
@@ -36,64 +47,93 @@
 </head>
 
 <body>
+  <!-- Ícones reutilizados -->
+  <svg class="icon-sprite" aria-hidden="true" focusable="false">
+    <symbol id="icon-pin" viewBox="0 0 24 24">
+      <path fill="currentColor"
+        d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" />
+    </symbol>
+    <symbol id="icon-whatsapp" viewBox="0 0 24 24">
+      <path fill="currentColor"
+        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+    </symbol>
+  </svg>
+
   <!-- Seção Hero -->
   <section class="hero">
     <div class="logo-container">
-      <img src="logo.png" alt="Beatriz Massolari" class="logo">
+      <img src="logo.png" alt="Bia Massolari Makeup" class="logo" width="229" height="134">
     </div>
     <div class="hero-content">
-      <img src="perfil.jpg" alt="Beatriz Massolari" class="hero-profile-photo">
-      <p class="hero-text">Sou maquiadora profissional, tenho 32 anos e atuo há mais de 10 anos no mercado da beleza.
-        Natural do Rio de Janeiro, Brasil, construí minha trajetória com dedicação, aprimoramento constante e muito amor
-        pela maquiagem.</p>
+      <img src="perfil.jpg" alt="Beatriz Massolari, maquiadora, sorrindo com maquiagem esfumada e batom nude"
+        class="hero-profile-photo" width="220" height="220">
+      <h1 class="hero-title">Maquiagem e penteado para noivas e eventos em Toulouse</h1>
+      <p class="hero-text">Sou maquiadora profissional e atuo há mais de 10 anos no mercado da beleza. Natural do Rio
+        de Janeiro, construí minha trajetória com dedicação, aprimoramento constante e muito amor pela maquiagem.</p>
+      <a href="https://wa.me/330745194149?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio"
+        class="btn btn-primary" target="_blank" rel="noopener">
+        <svg class="icon" aria-hidden="true">
+          <use href="#icon-whatsapp" />
+        </svg>
+        Agendar pelo WhatsApp
+      </a>
     </div>
-    <div class="scroll-indicator">
-      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+    <a href="#servicos" class="scroll-indicator" aria-label="Ver serviços">
+      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        aria-hidden="true">
         <polyline points="6 9 12 15 18 9"></polyline>
       </svg>
-    </div>
+    </a>
   </section>
 
   <!-- Seção Sobre -->
   <section class="about-section">
     <div class="about-content">
       <div class="text-with-photo left">
-        <img src="apresentacao-1.jpg" alt="Beatriz Massolari" class="profile-photo">
+        <img src="apresentacao-1.jpg"
+          alt="Beatriz com maquiagem dourada iluminada e olhos fechados" class="profile-photo" width="100"
+          height="100" loading="lazy">
         <p>Ao longo dos anos, desenvolvi técnicas que valorizam a beleza natural de cada pessoa, respeitando estilos,
           personalidades e ocasiões especiais.</p>
       </div>
 
       <div class="text-with-photo right">
-        <img src="apresentacao-3.jpg" alt="Beatriz Massolari" class="profile-photo">
-        <p>Acredito que a maquiagem vai além da estética: ela transforma, fortalece
-          a autoestima e revela confiança.</p>
+        <img src="apresentacao-3.jpg" alt="Beatriz com delineado, cabelo ondulado e batom vermelho"
+          class="profile-photo" width="100" height="100" loading="lazy">
+        <p>Acredito que a maquiagem vai além da estética: ela transforma, fortalece a autoestima e revela confiança.</p>
       </div>
 
       <div class="text-with-photo left">
-        <img src="apresentacao-2.jpg" alt="Beatriz Massolari" class="profile-photo">
+        <img src="apresentacao-2.jpg" alt="Beatriz com delineado gatinho e batom nude" class="profile-photo"
+          width="100" height="100" loading="lazy">
         <p>Trabalho com paixão, cuidado e atenção aos detalhes, oferecendo um atendimento personalizado para que cada
           cliente se sinta única, segura e ainda mais bonita.</p>
       </div>
     </div>
   </section>
 
-  <!-- Título Serviços -->
-  <section class="services-title">
-    <h2>Serviços</h2>
-  </section>
-
-  <!-- Serviço 1 -->
-  <section class="service-section bg-rose">
+  <!-- Serviço 1 (abre a área de serviços) -->
+  <section class="service-section bg-rose" id="servicos">
     <div class="service-content">
-      <h3 class="service-name">Pacote Noiva Exclusivo</h3>
-      <p class="service-subtitle">Maquiagem e penteado para o dia do seu casamento</p>
-      <p class="service-price">€300</p>
-      <div class="service-alternatives">
-        <p class="service-alternative-price">Apenas Maquiagem: €210</p>
-        <p class="service-alternative-price">Apenas Penteado: €120</p>
-      </div>
-      <p class="service-location">📍 Vou até você</p>
-      <p class="service-description">No dia do seu "sim", ele é todo seu! Para você se sentir segura, linda e
+      <h2 class="section-title">Serviços</h2>
+
+      <header class="service-header">
+        <h3 class="service-name">Pacote Noiva Exclusivo</h3>
+        <p class="service-subtitle">Maquiagem e penteado para o dia do seu casamento</p>
+        <p class="service-price">€300</p>
+        <div class="service-alternatives">
+          <p>Apenas maquiagem: €210</p>
+          <p>Apenas penteado: €120</p>
+        </div>
+        <p class="service-location">
+          <svg class="icon" aria-hidden="true">
+            <use href="#icon-pin" />
+          </svg>
+          Vou até você
+        </p>
+      </header>
+
+      <p class="service-description">No dia do seu “sim”, ele é todo seu! Para você se sentir segura, linda e
         confiante do início ao fim, o pacote inclui:</p>
       <ul class="service-benefits">
         <li>Teste de maquiagem e penteado antes do grande dia</li>
@@ -101,12 +141,32 @@
         <li>Agenda do dia reservada exclusivamente para você</li>
         <li>Cílios postiços inclusos</li>
       </ul>
-      <p class="service-fine-print">Vantagens válidas também para as opções de apenas maquiagem ou apenas penteado.
-        Para locais fora de Toulouse, o deslocamento é cobrado à parte. Madrinhas, mãe, sogra e outras pessoas
-        próximas também podem ser atendidas no mesmo dia, com valor à parte.</p>
+
+      <div class="service-info">
+        <h4>Bom saber</h4>
+        <ul>
+          <li>As vantagens também valem para as opções de apenas maquiagem ou apenas penteado.</li>
+          <li>Para locais fora de Toulouse, o deslocamento é cobrado à parte.</li>
+          <li>Madrinhas, mãe, sogra e outras pessoas próximas também podem ser atendidas no mesmo dia, com valor à
+            parte.</li>
+        </ul>
+      </div>
+
+      <a href="https://wa.me/330745194149?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20o%20Pacote%20Noiva%20Exclusivo"
+        class="btn btn-primary" target="_blank" rel="noopener">
+        <svg class="icon" aria-hidden="true">
+          <use href="#icon-whatsapp" />
+        </svg>
+        Agendar o Pacote Noiva
+      </a>
+
       <div class="service-images">
-        <img src="maquiagem-noiva-2.jpg" alt="Maquiagem para Noiva" class="service-photo">
-        <img src="maquiagem-noiva-3.jpg" alt="Maquiagem para Noiva" class="service-photo">
+        <img src="maquiagem-noiva-2.jpg"
+          alt="Noiva de cabelo crespo volumoso com tiara, sombra dourada e batom marrom" class="service-photo"
+          width="1440" height="1583" loading="lazy">
+        <img src="maquiagem-noiva-3.jpg"
+          alt="Noiva de perfil com coque de cachos, tiara e maquiagem iluminada" class="service-photo"
+          width="1440" height="1440" loading="lazy">
       </div>
     </div>
   </section>
@@ -114,60 +174,91 @@
   <!-- Serviço 2 -->
   <section class="service-section bg-blush">
     <div class="service-content">
-      <h3 class="service-name">Maquiagem e Penteado para Eventos</h3>
-      <p class="service-subtitle">Para convidadas, madrinhas, formandas… e noivas também!</p>
-      <p class="service-price">€140</p>
-      <div class="service-alternatives">
-        <p class="service-alternative-price">Apenas Maquiagem: €80</p>
-        <p class="service-alternative-price">Apenas Penteado: €70</p>
-      </div>
-      <p class="service-location">📍 Atendimento no meu espaço</p>
-      <p class="service-description">Beleza na medida certa para celebrar!</p>
-      <p class="service-description">Maquiagem e penteado pensados para valorizar sua beleza e durar do
-        início ao fim do evento, com cílios postiços inclusos!</p>
+      <header class="service-header">
+        <h3 class="service-name">Maquiagem e penteado para eventos</h3>
+        <p class="service-subtitle">Para convidadas, madrinhas, formandas… e noivas também!</p>
+        <p class="service-price">€140</p>
+        <div class="service-alternatives">
+          <p>Apenas maquiagem: €80</p>
+          <p>Apenas penteado: €70</p>
+        </div>
+        <p class="service-location">
+          <svg class="icon" aria-hidden="true">
+            <use href="#icon-pin" />
+          </svg>
+          Atendimento no meu espaço
+        </p>
+      </header>
+
+      <p class="service-description">Beleza na medida certa para celebrar! Maquiagem e penteado pensados para
+        valorizar sua beleza e durar do início ao fim do evento, com cílios postiços inclusos.</p>
+
       <div class="service-note">
         <p><strong>Vai se casar e prefere algo mais simples?</strong> Você também pode escolher este serviço! Só não
           estão incluídos o teste antes do grande dia, o atendimento no local que você escolher e a agenda do dia
           reservada para você, que são exclusivos do Pacote Noiva.</p>
       </div>
+
+      <a href="https://wa.me/330745194149?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20maquiagem%20e%20penteado%20para%20um%20evento"
+        class="btn btn-primary" target="_blank" rel="noopener">
+        <svg class="icon" aria-hidden="true">
+          <use href="#icon-whatsapp" />
+        </svg>
+        Agendar para meu evento
+      </a>
+
       <div class="service-images">
-        <img src="maquiagem-convidado-1.jpg" alt="Maquiagem para Convidado" class="service-photo">
-        <img src="maquiagem-convidado-2.jpg" alt="Maquiagem para Convidado" class="service-photo">
-        <img src="maquiagem-convidado-3.jpg" alt="Maquiagem para Convidado" class="service-photo">
-        <img src="maquiagem-convidado-4.jpg" alt="Maquiagem para Convidado" class="service-photo">
-        <img src="maquiagem-convidado-5.jpg" alt="Maquiagem para Convidado" class="service-photo">
-        <img src="maquiagem-convidado-6.jpg" alt="Maquiagem para Convidado" class="service-photo">
+        <img src="maquiagem-convidado-1.jpg" alt="Penteado semipreso com trança lateral e cachos nas pontas"
+          class="service-photo" width="1440" height="1538" loading="lazy">
+        <img src="maquiagem-convidado-2.jpg" alt="Rabo de cavalo alto com ondas loiras volumosas"
+          class="service-photo" width="1440" height="1692" loading="lazy">
+        <img src="maquiagem-convidado-3.jpg" alt="Maquiagem com delineado marcado e cabelo curto ondulado"
+          class="service-photo" width="1440" height="1440" loading="lazy">
+        <img src="maquiagem-convidado-4.jpg" alt="Maquiagem com delineado gatinho e batom roxo" class="service-photo"
+          width="1440" height="1440" loading="lazy">
+        <img src="maquiagem-convidado-5.jpg" alt="Maquiagem com sombra lilás e pele iluminada em cabelo crespo"
+          class="service-photo" width="1440" height="1440" loading="lazy">
+        <img src="maquiagem-convidado-6.jpg" alt="Maquiagem rosada com cílios marcados e cabelo longo ondulado"
+          class="service-photo" width="1440" height="1440" loading="lazy">
       </div>
     </div>
   </section>
 
-  <!-- Serviço 3 -->
+  <!-- Outros serviços -->
   <section class="service-section bg-powder">
-    <div class="service-content">
-      <h3 class="service-name">Maquiagem para Noivo</h3>
-      <p class="service-price">€30</p>
-      <p class="service-description">Maquiagem para o noivo focada em correções sutis: olheiras, vermelhidão e
-        imperfeições, garantindo uma aparência natural e impecável para fotos e cerimônia.</p>
-    </div>
-  </section>
+    <div class="other-services">
+      <h2 class="section-title">Outros serviços</h2>
+      <div class="service-cards">
+        <article class="service-card">
+          <h3 class="service-name">Maquiagem para noivo</h3>
+          <p class="service-price">€30</p>
+          <p class="service-description">Correções sutis de olheiras, vermelhidão e imperfeições, para uma aparência
+            natural e impecável nas fotos e na cerimônia.</p>
+          <a href="https://wa.me/330745194149?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20a%20maquiagem%20para%20noivo"
+            class="btn btn-secondary" target="_blank" rel="noopener">Agendar</a>
+        </article>
 
-  <!-- Serviço 4 -->
-  <section class="service-section bg-rose">
-    <div class="service-content">
-      <h3 class="service-name">Maquiagem para Meninas (menores de 15 anos)</h3>
-      <p class="service-price">€40</p>
-      <p class="service-description">Maquiagem leve a delicada, respeitando a idade e realçando a beleza natural, sem
-        excessos e sem pesar.</p>
-    </div>
-  </section>
+        <article class="service-card">
+          <h3 class="service-name">Maquiagem para meninas</h3>
+          <p class="service-card-meta">Menores de 15 anos</p>
+          <p class="service-price">€40</p>
+          <p class="service-description">Maquiagem leve e delicada, respeitando a idade e realçando a beleza natural,
+            sem excessos e sem pesar.</p>
+          <a href="https://wa.me/330745194149?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20a%20maquiagem%20para%20menina"
+            class="btn btn-secondary" target="_blank" rel="noopener">Agendar</a>
+        </article>
 
-  <!-- Serviço 5 -->
-  <section class="service-section bg-blush">
-    <div class="service-content">
-      <h3 class="service-name">Apenas Babyliss</h3>
-      <p class="service-price">€50</p>
-      <div class="service-images">
-        <img src="babyliss-1.jpg" alt="Babyliss" class="service-photo">
+        <article class="service-card">
+          <img src="babyliss-1.jpg" alt="Cabelo castanho longo com cachos modelados com babyliss"
+            class="service-card-photo" width="1400" height="1744" loading="lazy">
+          <h3 class="service-name">Babyliss</h3>
+          <p class="service-card-meta">Cachos modelados</p>
+          <p class="service-price">€50</p>
+          <p class="service-description">Ondas e cachos modelados com babyliss, para quem quer apenas finalizar o
+            cabelo.</p>
+          <a href="https://wa.me/330745194149?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20o%20babyliss"
+            class="btn btn-secondary" target="_blank" rel="noopener">Agendar</a>
+        </article>
       </div>
     </div>
   </section>
@@ -175,7 +266,7 @@
   <!-- Seção de Política de Reserva -->
   <section class="policy-section">
     <div class="policy-content">
-      <h2>Política de Reserva</h2>
+      <h2>Política de reserva</h2>
       <p>O fechamento da vaga é realizado somente mediante o pagamento de um sinal de 30% do valor total, garantindo a
         reserva e confirmação. Esse valor não é devolvido em caso de desistência.</p>
     </div>
@@ -184,36 +275,36 @@
   <!-- Seção de Agendamento -->
   <section class="contact-section">
     <div class="contact-content">
-      <h2>Agende seu Horário</h2>
+      <h2>Agende seu horário</h2>
       <p>Entre em contato e agende seu atendimento. Será um prazer cuidar da sua beleza!</p>
-      <a href="https://wa.me/330745194149?text=Olá! Gostaria de agendar um horário" class="whatsapp-btn"
-        target="_blank">
-        <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
-          <path
-            d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+      <a href="https://wa.me/330745194149?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio"
+        class="btn btn-primary btn-large" target="_blank" rel="noopener">
+        <svg class="icon" aria-hidden="true">
+          <use href="#icon-whatsapp" />
         </svg>
-        Agendar
+        Agendar pelo WhatsApp
       </a>
     </div>
   </section>
 
   <!-- Footer com Redes Sociais -->
   <footer class="footer">
-    <h3>Siga nas Redes Sociais</h3>
+    <h2>Siga nas redes sociais</h2>
     <div class="social-icons">
-      <a href="https://instagram.com/biamassolarimakeup" target="_blank" class="social-link">
-        <svg viewBox="0 0 24 24" width="40" height="40" fill="currentColor">
+      <a href="https://instagram.com/biamassolarimakeup" target="_blank" rel="noopener" class="social-link"
+        aria-label="Instagram @biamassolarimakeup">
+        <svg viewBox="0 0 24 24" width="40" height="40" fill="currentColor" aria-hidden="true">
           <path
             d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
         </svg>
       </a>
-      <a href="https://wa.me/330745194149" target="_blank" class="social-link">
-        <svg viewBox="0 0 24 24" width="40" height="40" fill="currentColor">
-          <path
-            d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+      <a href="https://wa.me/330745194149" target="_blank" rel="noopener" class="social-link" aria-label="WhatsApp">
+        <svg width="40" height="40" aria-hidden="true">
+          <use href="#icon-whatsapp" />
         </svg>
       </a>
     </div>
+    <p class="footer-handle">@biamassolarimakeup</p>
     <p class="footer-text">© 2026 Beatriz Massolari. Todos os direitos reservados.</p>
   </footer>
 </body>

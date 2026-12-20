@@ -41,8 +41,8 @@
   /* Tipografia */
   --font-display: 'Cormorant Garamond', Georgia, serif;
   --font-body: 'Montserrat', system-ui, sans-serif;
-  --weight-light: 300;
   --weight-regular: 400;
+  --weight-body: var(--weight-regular);
   --weight-medium: 500;
   --weight-semibold: 600;
   --weight-bold: 700;
@@ -52,10 +52,12 @@
   --text-base: 1rem;
   --text-md: 1.05rem;
   --text-lg: 1.1rem;
-  --title-sm: 1.5rem;
-  --title-md: 2rem;
-  --title-lg: 2.5rem;
-  --price-lg: 2.5rem;
+  --title-sm: 1.6rem;   /* nome do serviço em cartão, rodapé */
+  --title-md: 2.25rem;  /* nome do serviço principal */
+  --title-lg: 2.75rem;  /* títulos de seção */
+  --title-xl: 2.75rem;  /* título da abertura */
+  --price-md: 1.6rem;   /* preço em cartão */
+  --price-lg: 2rem;     /* preço do serviço principal */
 
   --leading-tight: 1.1;
   --leading-base: 1.6;
@@ -76,6 +78,7 @@
   /* Larguras de conteúdo */
   --width-text: 600px;
   --width-wide: 700px;
+  --width-grid: 1000px;
 
   /* Raios */
   --radius-sm: 10px;
@@ -97,9 +100,11 @@
 
 @media (max-width: 480px) {
   :root {
-    --title-md: 1.6rem;
-    --title-lg: 2rem;
-    --price-lg: 2rem;
+    --title-sm: 1.5rem;
+    --title-md: 1.8rem;
+    --title-lg: 2.1rem;
+    --title-xl: 2rem;
+    --price-lg: 1.75rem;
     --text-lg: 1rem;
     --text-md: 1rem;
   }
