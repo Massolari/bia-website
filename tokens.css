@@ -55,7 +55,6 @@
   --title-sm: 1.6rem;   /* nome do serviço em cartão, rodapé */
   --title-md: 2.25rem;  /* nome do serviço principal */
   --title-lg: 2.75rem;  /* títulos de seção */
-  --title-xl: 2.75rem;  /* título da abertura */
   --price-md: 1.6rem;   /* preço em cartão */
   --price-lg: 2rem;     /* preço do serviço principal */
 
@@ -103,7 +102,6 @@
     --title-sm: 1.5rem;
     --title-md: 1.8rem;
     --title-lg: 2.1rem;
-    --title-xl: 2rem;
     --price-lg: 1.75rem;
     --text-lg: 1rem;
     --text-md: 1rem;

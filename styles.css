@@ -114,8 +114,7 @@ a:focus-visible {
   flex-direction: column;
   align-items: center;
   justify-content: space-between;
-  gap: var(--space-6);
-  padding: 30px var(--space-5) 90px;
+  padding: 30px var(--space-5);
   background: rgba(255, 255, 255, 0.85);
   position: relative;
 }
@@ -138,9 +137,10 @@ a:focus-visible {
   flex-direction: column;
   align-items: center;
   text-align: center;
-  max-width: var(--width-wide);
+  max-width: var(--width-text);
   flex: 1;
   justify-content: center;
+  padding: 0 var(--space-5);
   width: 100%;
 }
 
@@ -156,31 +156,13 @@ a:focus-visible {
   animation: fadeIn 2s var(--ease) forwards;
 }
 
-.hero-title {
-  font-size: var(--title-xl);
-  max-width: 24ch;
-  text-wrap: balance;
-  margin-bottom: var(--space-5);
-  opacity: 0;
-  transform: translateY(30px);
-  animation: fadeInUp 1s var(--ease) 0.3s forwards;
-}
-
 .hero-text {
   font-size: var(--text-lg);
   color: var(--color-text-muted);
   line-height: var(--leading-relaxed);
-  max-width: 60ch;
-  margin-bottom: var(--space-7);
   opacity: 0;
   transform: translateY(30px);
   animation: fadeInUp 1s var(--ease) 0.5s forwards;
-}
-
-.hero-content .btn {
-  opacity: 0;
-  transform: translateY(30px);
-  animation: fadeInUp 1s var(--ease) 0.7s forwards;
 }
 
 @keyframes fadeIn {
@@ -631,7 +613,6 @@ a:focus-visible {
   .hero-profile-photo {
     width: 180px;
     height: 180px;
-    margin-bottom: var(--space-6);
   }
 
   .scroll-indicator {
@@ -687,9 +668,7 @@ a:focus-visible {
 
   .logo-container,
   .hero-profile-photo,
-  .hero-title,
   .hero-text,
-  .hero-content .btn,
   .about-section,
   .text-with-photo,
   .service-section {

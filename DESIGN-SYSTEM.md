@@ -39,7 +39,6 @@ entre seções consecutivas.
 
 | Token | Desktop | Celular | Uso |
 | --- | --- | --- | --- |
-| `--title-xl` | 2.75rem | 2rem | Título da abertura |
 | `--title-lg` | 2.75rem | 2.1rem | Títulos de seção ("Serviços", "Política de reserva") |
 | `--title-md` | 2.25rem | 1.8rem | Nome do serviço principal |
 | `--price-lg` | 2rem | 1.75rem | Preço do serviço principal |
@@ -61,8 +60,7 @@ entre seções consecutivas.
 - Dentro de um serviço principal, os blocos (cabeçalho, descrição, lista, "Bom saber", botão,
   galeria) ficam empilhados com `gap: --space-7`; dentro do cabeçalho, `--space-2`. Não usar
   margens negativas para compensar espaços.
-- Larguras: `--width-text` 600px (serviços, contato), `--width-wide` 700px (abertura, sobre,
-  política), `--width-grid` 1000px (grade de cartões).
+- Larguras: `--width-text` 600px (abertura, serviços, contato), `--width-wide` 700px (sobre, política), `--width-grid` 1000px (grade de cartões).
 - Raios: `--radius-sm` 10px (fotos da galeria, notas), `--radius-md` 18px (cartões, "Bom saber"),
   `--radius-pill` (botões e selos), `--radius-round` (fotos redondas).
 - Sombras: `--shadow-sm` (fotos pequenas, cartões), `--shadow-md` (foto da abertura),
